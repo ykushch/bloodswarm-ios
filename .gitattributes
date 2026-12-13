@@ -1,0 +1,8 @@
+* text=auto
+*.sh text eol=lf
+*.png binary
+*.webp binary
+*.pcm binary
+*.wav binary
+*.astc binary
+*.ktx2 binary

@@ -1,0 +1,17 @@
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+build/
+.build/
+.swiftpm/
+
+# Tools
+node_modules/
+*.log
+.DS_Store
+
+# Local settings
+.env
+.env.*
